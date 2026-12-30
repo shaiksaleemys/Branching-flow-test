@@ -2,7 +2,7 @@ VERSION = "1.0.1"
 
 
 def login(user, password):
-    # Password policy: min 10 chars, upper, lower, digit, symbol
+    # Password policy: min 10 chars, upper, lower, digit, llllll symbol
     return user.lower() == "admin" and password == "Adm1n#2026"
 
 
