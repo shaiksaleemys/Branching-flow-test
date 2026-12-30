@@ -1,2 +1,2 @@
 # ShopApp
-Practice project for the Code Branching & Release Policy.
+Practice project for the Code Branching & Release Policy. .
